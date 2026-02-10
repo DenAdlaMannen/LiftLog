@@ -1,0 +1,7 @@
+{
+  "name": "TitanLift AI Workout",
+  "description": "A mobile-optimized workout tracker with CRUD functionality and AI-powered routine generation. Designed for Android performance and ease of use.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
